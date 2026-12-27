@@ -6,11 +6,7 @@ This project leverages Power BI to analyze smart pet device performance, pet dem
 
 ## Dashboard Demonstration
 
-[Watch the Interactive Dashboard Demonstration](
-
-https://github.com/user-attachments/assets/2afb7e9b-3d49-484a-a554-6747308e6bd0
-
-)
+[Watch the Interactive Dashboard Demonstration](https://1drv.ms/v/c/ccdc175576c8980f/IQBe_llnL4KaQqoCZBC7uLYmAeMHz49Sib_dmRigt41wueM?e=r0xPxE)
 ## Business Objectives
 
 - Evaluate product performance.
