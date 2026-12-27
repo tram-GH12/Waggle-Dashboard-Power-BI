@@ -40,8 +40,19 @@ This project leverages Power BI to analyze smart pet device performance, pet dem
 
 ## Key Findings
 
-[Summarize the main business findings from the analysis.]
+### 1.) Product Effectiveness
+- The analysis revealed that cats wearing the Lapcat device did not experience the same increase in average daily steps as dogs wearing the Lapdog device.
+- While dogs demonstrated an upward trend in average daily steps, cats' activity levels remained relatively stable throughout the year.
+- These findings suggest that the Lapcat device may not be as effective in encouraging physical activity as the Lapdog device.
+
+### Customer Satisfaction
+- Lapdog received an average customer rating of 4.69 out of 5, compared to 1.64 out of 5 for Lapcat.
+- The 3.05-point difference highlights a substantial gap in customer satisfaction between the two products, indicating a need to investigate the factors contributing to Lapcat's lower ratings.
+
+## Business Recommendation
+- Investigate the factors contributing to Lapcat's low customer satisfaction ratings.
+- Conduct further research into why cats wearing the Lapcat device did not demonstrate similar improvements in physical activity.
+- Consider the findings when evaluating future product development and improvement initiatives.
 
 ## Project Files
-
-The Power BI project file is available in this repository for further exploration.
+https://1drv.ms/u/c/ccdc175576c8980f/IQDwhG4hCzdfSbKD3wy7awBsAXmO-JEiYQeCGcPpKjlHttg?e=3AJ6Hu
